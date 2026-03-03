@@ -25,16 +25,18 @@ import { useClients } from "@/hooks/use-clients";
 import { Plus, Trash2, Eye } from "lucide-react";
 import { useState } from "react";
 
-function statusVariant(stato: string): "default" | "secondary" | "destructive" | "outline" {
+function statusVariant(stato: string): "default" | "secondary" | "destructive" | "outline" | "warning" | "success" {
   switch (stato) {
     case "consegnata":
     case "accettata":
-      return "default";
+      return "success";
     case "inviata":
-      return "secondary";
+      return "default";
     case "scartata":
     case "rifiutata":
       return "destructive";
+    case "bozza":
+      return "warning";
     default:
       return "outline";
   }
@@ -85,7 +87,7 @@ export function Invoices() {
   return (
     <div>
       <div className="flex items-center justify-between">
-        <h1 className="text-3xl font-bold tracking-tight">{t("invoices.title")}</h1>
+        <h1 className="text-2xl font-semibold tracking-tight">{t("invoices.title")}</h1>
         <Button onClick={() => navigate("/invoices/new")}>
           <Plus className="mr-2 h-4 w-4" />
           {t("invoices.new")}
@@ -123,7 +125,7 @@ export function Invoices() {
                     {new Date(inv.dataEmissione).toLocaleDateString("it-IT")}
                   </TableCell>
                   <TableCell>{getClientName(inv.clientId)}</TableCell>
-                  <TableCell>
+                  <TableCell className="font-mono">
                     {parseFloat(inv.totaleDocumento).toFixed(2)}
                   </TableCell>
                   <TableCell>
