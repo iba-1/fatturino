@@ -69,3 +69,21 @@ No quick fixes. Always diagnose to the root cause and devise proper solutions. N
 
 - Fix hacky code now or create a tracked ticket with a deadline — "later" never comes
 - Don't skip fundamentals just because the code compiles and runs
+
+
+## Design Context
+
+**Users:** Tech-savvy Italian freelancers (Regime Forfettario). They expect Linear/Vercel-level polish. Tax/invoicing is a chore — reduce cognitive load.
+
+**Brand Personality:** Friendly · Modern · Approachable. Warm and inviting with developer-tool precision. Evoke confidence without anxiety.
+
+**Aesthetic Direction:** Clean like Linear/Vercel but warmer. Warm cream + pastel mint palette. Light mode only. Anti-references: cluttered accounting software, cold enterprise dashboards, overly playful fintech.
+
+**Design Principles:**
+1. **Precision Over Decoration** — Every element earns its place. Numbers get JetBrains Mono treatment.
+2. **Warm Confidence** — Cream backgrounds, soft pastels, forest green sidebar anchor trust.
+3. **Effortless Flow** — Subtle motion (150-300ms), immediate feedback, progressive disclosure.
+4. **Typographic Clarity** — Inter + JetBrains Mono, tight heading tracking, clear hierarchy.
+5. **Accessible by Default** — WCAG AA baseline, sufficient contrast, keyboard nav, visible focus states.
+
+Full design context: `.impeccable.md` in project root.
